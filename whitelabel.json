@@ -1,0 +1,22 @@
+{
+    "companyNamePrefix": "Eco",
+    "companyNameSuffix": "Guard",
+    "address": "123 Green Earth Way, Portland, OR 97201, USA",
+    "phone": "+15551234567",
+    "phoneDisplay": "+1 555 123 4567",
+    "email": "contact@ecoguard.com",
+    "footerAbout": "Eco Guard provides eco-friendly, safe, and effective pest control solutions. We protect your home and family while preserving the environment.",
+    "copyrightText": "EcoGuard",
+    "social": {
+        "facebook": "#",
+        "twitter": "#",
+        "instagram": "#",
+        "linkedin": "#",
+        "youtube": "#"
+    },
+    "colors": {
+        "primary": "#00b98e",
+        "secondary": "#333333",
+        "dark": "#091E3E"
+    }
+}
